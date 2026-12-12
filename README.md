@@ -17,7 +17,7 @@ Before writing code, I worked in manufacturing as a CNC and painting production 
 
 | Project | What it is | Stack |
 |---|---|---|
-| [Shrine](https://github.com/alvindwiic/E-comerce-L1-) · [demo](https://radiant-buttercream-d60070.netlify.app/) | Online shop web app grown from a Material Components codelab: login, search, categories, cart, checkout, and order history | Vite, SCSS, Netlify |
+| [Shrine](https://github.com/alvindwiic/E-comerce-L1-) · [demo](https://shrineapp.netlify.app/) | Online shop web app grown from a Material Components codelab: login, search, categories, cart, checkout, and order history | Vite, SCSS, Netlify |
 | [Portfolio](https://github.com/alvindwiic/Alvin-Portofolio) · [site](https://alvindwicahyo-portofolio.netlify.app) | My personal site: responsive, English/Indonesian, with a 3D ID-card hero | React, TypeScript, Vite |
 
 ## Get in touch
