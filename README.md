@@ -22,6 +22,6 @@ Before writing code, I worked in manufacturing as a CNC and painting production 
 
 ## Get in touch
 
-- Portfolio: [GANTI-ALAMAT-SITUS.netlify.app](https://alvindwicahyo-portofolio.netlify.app)
+- Portfolio: [alvindwicahyo-portofolio.netlify.app](https://alvindwicahyo-portofolio.netlify.app)
 - LinkedIn: [linkedin.com/in/alvin-dwicahyo](https://www.linkedin.com/in/alvin-dwicahyo/)
 - Email: alvindwiicahyo@gmail.com
